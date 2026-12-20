@@ -1,0 +1,840 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petualangan Belajar Tajwid | TajwidKids</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <nav class="navbar container">
+    <a href="index.html" class="brand">✦ TajwidKids</a>
+
+    <a href="index.html" class="button primary">
+      ← Kembali ke Beranda
+    </a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO BELAJAR -->
+<section class="learning-hero">
+  <div class="container">
+    <span class="eyebrow">✦ Petualangan Belajar</span>
+
+    <h1>Yuk, Belajar Ilmu Tajwid!</h1>
+
+    <p>
+      Halo, adik-adik hebat! Selamat datang di petualangan TajwidKids.
+      Di sini kita akan belajar mengenal huruf hijaiyah, tanda baca,
+      hukum mad, dan berbagai hukum bacaan lainnya melalui video,
+      kuis, serta permainan yang menyenangkan.
+    </p>
+
+    <div class="learning-hero-note">
+      📖 Belajar sedikit demi sedikit, agar semakin lancar membaca Al-Qur'an!
+    </div>
+  </div>
+</section>
+
+<!-- KONTEN PEMBELAJARAN -->
+<section class="section learning-main">
+  <div class="container learning-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="learning-sidebar">
+      <h3>📚 Daftar Petualangan</h3>
+
+      <p class="sidebar-caption">Pilih materi yang ingin kamu pelajari.</p>
+
+      <nav class="chapter-list">
+        <a href="#huruf-hijaiyah" class="chapter-link">
+          <span>01</span>
+          <div>
+            <strong>Huruf Hijaiyah</strong>
+            <small>Mengenal 29 huruf</small>
+          </div>
+        </a>
+
+        <a href="#tanda-baca" class="chapter-link">
+          <span>02</span>
+          <div>
+            <strong>Tanda Baca & Waqaf</strong>
+            <small>Harakat dan tanda berhenti</small>
+          </div>
+        </a>
+
+        <a href="#hukum-mad" class="chapter-link">
+          <span>03</span>
+          <div>
+            <strong>Hukum Mad</strong>
+            <small>Mengenal bacaan panjang</small>
+          </div>
+        </a>
+
+        <a href="#nun-tanwin" class="chapter-link">
+          <span>04</span>
+          <div>
+            <strong>Nun Mati & Tanwin</strong>
+            <small>Empat hukum bacaan</small>
+          </div>
+        </a>
+
+        <a href="#mim-sukun" class="chapter-link">
+          <span>05</span>
+          <div>
+            <strong>Hukum Mim Sukun</strong>
+            <small>Tiga hukum bacaan</small>
+          </div>
+        </a>
+      </nav>
+
+      <div class="sidebar-tip">
+        <span>🌟</span>
+        <strong>Tips Belajar</strong>
+        <p>
+          Tonton videonya sampai selesai, lalu kerjakan kuis dan
+          coba permainan agar semakin memahami materi.
+        </p>
+      </div>
+    </aside>
+
+    <!-- MATERI UTAMA -->
+    <div class="lesson-content">
+
+      <!-- ================================== -->
+      <!-- 01. HURUF HIJAIYAH -->
+      <!-- ================================== -->
+      <section class="lesson-section" id="huruf-hijaiyah">
+
+        <div class="lesson-heading">
+          <span class="lesson-number">PETUALANGAN 01</span>
+          <h2>🔤 Mengenal Huruf Hijaiyah</h2>
+          <p>
+            Sebelum membaca Al-Qur'an, kita perlu mengenal huruf-huruf
+            hijaiyah terlebih dahulu. Yuk, pelajari 29 huruf hijaiyah
+            melalui materi berikut!
+          </p>
+        </div>
+
+        <div class="material-card">
+          <div class="material-title">
+            <span>📖</span>
+            <div>
+              <h3>Materi: 29 Huruf Hijaiyah</h3>
+              <p>Kenali bentuk dan nama setiap huruf hijaiyah.</p>
+            </div>
+          </div>
+
+          <div class="embed-ratio">
+            <iframe
+              loading="lazy"
+              src="https://www.canva.com/design/DAHdncu5Emc/ZTNCRYw3DZR79c0LWAeduQ/watch?embed"
+              title="Materi 29 Huruf Hijaiyah"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <p class="source-credit">
+            Desain materi oleh Mumtazu Ni'amih.
+          </p>
+        </div>
+
+        <div class="activity-grid">
+
+          <div class="activity-card">
+            <div class="activity-icon">📝</div>
+            <h3>Kuis Huruf Hijaiyah</h3>
+            <p>
+              Sudah mengenal huruf hijaiyah? Yuk, uji pemahamanmu
+              melalui kuis berikut!
+            </p>
+
+            <a
+              class="lesson-button"
+              href="https://forms.gle/gBUdeNmVJ1FcFQAh9"
+              target="_blank"
+              rel="noopener noreferrer">
+              Kerjakan Kuis →
+            </a>
+          </div>
+
+          <div class="activity-card">
+            <div class="activity-icon">🎮</div>
+            <h3>Game Huruf Hijaiyah</h3>
+            <p>
+              Ayo bermain sambil belajar agar semakin mudah
+              mengingat huruf-huruf hijaiyah!
+            </p>
+
+            <a
+              class="lesson-button"
+              href="https://share.gemini.google/uHwFU8Ww9yIl"
+              target="_blank"
+              rel="noopener noreferrer">
+              Mainkan Game →
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ================================== -->
+      <!-- 02. TANDA BACA DAN WAQAF -->
+      <!-- ================================== -->
+      <section class="lesson-section" id="tanda-baca">
+
+        <div class="lesson-heading">
+          <span class="lesson-number">PETUALANGAN 02</span>
+          <h2>📝 Tanda Baca dan Waqaf</h2>
+
+          <p>
+            Setelah mengenal huruf hijaiyah, sekarang kita belajar
+            tanda baca dan tanda waqaf. Keduanya membantu kita
+            membaca Al-Qur'an dengan lebih tepat.
+          </p>
+        </div>
+
+
+        <!-- HARAKAT -->
+        <div class="lesson-subsection">
+          <h3>📌 A. Materi Harakat (Tanda Baca)</h3>
+
+          <p class="subsection-description">
+            Harakat merupakan tanda baca yang membantu kita mengetahui
+            bunyi huruf hijaiyah. Yuk, pelajari satu per satu!
+          </p>
+
+          <div class="video-grid">
+
+            <div class="video-card">
+              <h4>1. Fathah, Kasrah, dan Dhammah</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/LOuZVvujF0M"
+                  title="Harakat Fathah Kasrah Dhammah"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>2. Tanwin</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/nUB21H1bilA"
+                  title="Materi Tanwin"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>3. Tasydid</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/gb-jONYuNzY"
+                  title="Materi Tasydid"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>4. Sukun</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/q5Ae0Hg_NYk"
+                  title="Materi Sukun"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- WAQAF -->
+        <div class="lesson-subsection">
+          <h3>📌 B. Materi Tanda Waqaf</h3>
+
+          <p class="subsection-description">
+            Tanda waqaf merupakan tanda dalam Al-Qur'an yang memberikan
+            petunjuk kapan kita boleh berhenti atau melanjutkan bacaan.
+            Mari pelajari macam-macamnya!
+          </p>
+
+          <div class="video-grid">
+
+            <div class="video-card">
+              <h4>1. Waqaf Mu'annaqah</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/zkEjkXlUoDg"
+                  title="Waqaf Muannaqah"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>2. Al-Washlu Aula</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/YvBNpZSaEFA"
+                  title="Al Washlu Aula"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>3. Al-Waqfu Aula</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/JqorTEZnPRg"
+                  title="Al Waqfu Aula"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>4. Waqaf Jaiz</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/qglzMCEC3S4"
+                  title="Waqaf Jaiz"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>5. Waqaf Mamnu'</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/xFlVFS3XbN4"
+                  title="Waqaf Mamnu"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>6. Waqaf Lazim</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/ZCbw6ShxEqQ"
+                  title="Waqaf Lazim"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>7. Saktah</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/Zy66ypjVCS4"
+                  title="Materi Saktah"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <!-- KUIS DAN GAME TANDA BACA -->
+        <div class="lesson-subsection">
+          <h3>🎯 Ayo Berlatih!</h3>
+
+          <div class="activity-grid">
+
+            <div class="activity-card">
+              <div class="activity-icon">📝</div>
+              <h3>Kuis Harakat</h3>
+              <p>
+                Uji pemahamanmu tentang fathah, kasrah, dhammah,
+                tanwin, tasydid, dan sukun.
+              </p>
+
+              <a
+                class="lesson-button"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSf_5lt8XQ1BsP4tZT223X5ULnGKADAiJEOSPe2Y6dLxpd7yDw/viewform?usp=dialog"
+                target="_blank"
+                rel="noopener noreferrer">
+                Kerjakan Kuis →
+              </a>
+            </div>
+
+            <div class="activity-card">
+              <div class="activity-icon">🎮</div>
+              <h3>Game Harakat</h3>
+              <p>
+                Yuk, bermain sambil mengingat berbagai macam
+                tanda baca atau harakat!
+              </p>
+
+              <a
+                class="lesson-button"
+                href="https://share.gemini.google/tGvt8Dry34UN"
+                target="_blank"
+                rel="noopener noreferrer">
+                Mainkan Game →
+              </a>
+            </div>
+
+            <div class="activity-card">
+              <div class="activity-icon">📝</div>
+              <h3>Kuis Tanda Waqaf</h3>
+              <p>
+                Coba jawab pertanyaan seputar tanda waqaf yang
+                sudah kamu pelajari.
+              </p>
+
+              <a
+                class="lesson-button"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSdhi4JQadq_CwsnXBFBfRBmt1mG0OWn-yfq_BaNVFNVL6STFA/viewform?usp=dialog"
+                target="_blank"
+                rel="noopener noreferrer">
+                Kerjakan Kuis →
+              </a>
+            </div>
+
+            <div class="activity-card">
+              <div class="activity-icon">🎮</div>
+              <h3>Game Tanda Waqaf</h3>
+              <p>
+                Asah kemampuanmu mengenali tanda waqaf melalui
+                permainan interaktif!
+              </p>
+
+              <a
+                class="lesson-button"
+                href="https://share.gemini.google/lDCy2rrFhgK6"
+                target="_blank"
+                rel="noopener noreferrer">
+                Mainkan Game →
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+
+      <!-- ================================== -->
+      <!-- 03. HUKUM MAD -->
+      <!-- ================================== -->
+      <section class="lesson-section" id="hukum-mad">
+
+        <div class="lesson-heading">
+          <span class="lesson-number">PETUALANGAN 03</span>
+          <h2>📚 Mengenal Hukum Mad</h2>
+
+          <p>
+            Sekarang kita akan belajar tentang hukum mad.
+            Hukum mad berkaitan dengan panjang pendeknya bacaan
+            dalam membaca Al-Qur'an.
+          </p>
+        </div>
+
+        <div class="lesson-subsection">
+          <h3>📌 Materi Hukum Mad</h3>
+
+          <div class="video-grid">
+
+            <div class="video-card">
+              <h4>1. Penjelasan Umum Hukum Mad</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/2bWbJ55DSsU"
+                  title="Penjelasan Umum Hukum Mad"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>2. Mad Thabi'i</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/mYAIGWvzEjs"
+                  title="Materi Mad Thabii"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>3. Mad Far'i</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/NM6R-3EpEQY"
+                  title="Materi Mad Fari"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>4. Kesimpulan Hukum Mad</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/54VLPz91a8c"
+                  title="Kesimpulan Hukum Mad"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="activity-grid">
+
+          <div class="activity-card">
+            <div class="activity-icon">📝</div>
+            <h3>Kuis Hukum Mad</h3>
+            <p>
+              Sudah memahami hukum mad? Yuk, kerjakan kuis
+              untuk menguji pemahamanmu!
+            </p>
+
+            <a
+              class="lesson-button"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdjb66gOInqj7KPFxSzwchla_zA7s-VLrrEYdU1xjveLNnQGg/viewform?usp=dialog"
+              target="_blank"
+              rel="noopener noreferrer">
+              Kerjakan Kuis →
+            </a>
+          </div>
+
+          <div class="activity-card">
+            <div class="activity-icon">🎮</div>
+            <h3>Game Hukum Mad</h3>
+            <p>
+              Yuk, tantang dirimu melalui permainan tentang
+              hukum mad!
+            </p>
+
+            <a
+              class="lesson-button"
+              href="https://share.gemini.google/L6igrPvRCKdU"
+              target="_blank"
+              rel="noopener noreferrer">
+              Mainkan Game →
+            </a>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- ================================== -->
+      <!-- 04. NUN MATI DAN TANWIN -->
+      <!-- ================================== -->
+      <section class="lesson-section" id="nun-tanwin">
+
+        <div class="lesson-heading">
+          <span class="lesson-number">PETUALANGAN 04</span>
+          <h2>🌟 Hukum Nun Mati dan Tanwin</h2>
+
+          <p>
+            Pada petualangan ini kita akan mengenal empat hukum
+            bacaan nun mati dan tanwin. Yuk, simak video
+            pembelajarannya!
+          </p>
+        </div>
+
+        <div class="lesson-subsection">
+          <h3>📌 Materi Nun Mati dan Tanwin</h3>
+
+          <div class="video-grid">
+
+            <div class="video-card">
+              <h4>1. Izhar</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/-r1G0iiHc48"
+                  title="Materi Izhar"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>2. Idgham</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/ULSBaQOXPzs"
+                  title="Materi Idgham"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>3. Iqlab</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/L_e3Ahb6_sk"
+                  title="Materi Iqlab"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>4. Ikhfa</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/3gXl9JLiIFs"
+                  title="Materi Ikhfa"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="activity-grid">
+
+          <div class="activity-card">
+            <div class="activity-icon">📝</div>
+            <h3>Kuis Nun Mati dan Tanwin</h3>
+            <p>
+              Ayo uji kemampuanmu mengenali hukum Izhar,
+              Idgham, Iqlab, dan Ikhfa!
+            </p>
+
+            <a
+              class="lesson-button"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdE3yimkCmMjXwPiUKW0ku81hYUAvAvJyKP1LtrKyY3AnEG4A/viewform?usp=dialog"
+              target="_blank"
+              rel="noopener noreferrer">
+              Kerjakan Kuis →
+            </a>
+          </div>
+
+          <div class="activity-card">
+            <div class="activity-icon">🎮</div>
+            <h3>Game Nun Mati dan Tanwin</h3>
+            <p>
+              Belajar empat hukum bacaan nun mati dan tanwin
+              melalui permainan yang menyenangkan!
+            </p>
+
+            <a
+              class="lesson-button"
+              href="https://share.gemini.google/dEfyZfXgPfyB"
+              target="_blank"
+              rel="noopener noreferrer">
+              Mainkan Game →
+            </a>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- ================================== -->
+      <!-- 05. HUKUM MIM SUKUN -->
+      <!-- ================================== -->
+      <section class="lesson-section" id="mim-sukun">
+
+        <div class="lesson-heading">
+          <span class="lesson-number">PETUALANGAN 05</span>
+          <h2>💡 Hukum Mim Sukun</h2>
+
+          <p>
+            Petualangan terakhir! Kali ini kita akan belajar
+            tiga hukum bacaan mim sukun, yaitu Ikhfa Syafawi,
+            Idgham Mimi, dan Idzhar Syafawi.
+          </p>
+        </div>
+
+        <div class="lesson-subsection">
+          <h3>📌 Materi Hukum Mim Sukun</h3>
+
+          <div class="video-grid">
+
+            <div class="video-card">
+              <h4>1. Ikhfa Syafawi</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/goW6_5a_nec"
+                  title="Materi Ikhfa Syafawi"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>2. Idgham Mimi</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/MFORsh4DolU"
+                  title="Materi Idgham Mimi"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+            <div class="video-card">
+              <h4>3. Idzhar Syafawi</h4>
+
+              <div class="embed-ratio">
+                <iframe
+                  loading="lazy"
+                  src="https://www.youtube.com/embed/zYWAxdgFm5o"
+                  title="Materi Idzhar Syafawi"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- KUIS MIM SUKUN -->
+        <div class="lesson-subsection">
+          <h3>📝 Kuis Hukum Mim Sukun</h3>
+
+          <p class="subsection-description">
+            Setelah mempelajari ketiga hukum mim sukun, sekarang
+            waktunya menguji pemahamanmu melalui kuis berikut!
+          </p>
+
+          <div class="material-card">
+            <div class="embed-form">
+              <iframe
+                loading="lazy"
+                src="https://docs.google.com/forms/d/e/1FAIpQLSdgetx5A4IX_JZsYtuAX2vJ8q45Rpq4cPqNvu-fkjGdrnBEqg/viewform?embedded=true"
+                title="Kuis Hukum Mim Sukun"
+                width="100%"
+                height="1560"
+                frameborder="0"
+                marginheight="0"
+                marginwidth="0">
+                Loading…
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- GAME MIM SUKUN -->
+        <div class="activity-card single-activity">
+          <div class="activity-icon">🎮</div>
+          <h3>Game Hukum Mim Sukun</h3>
+          <p>
+            Hore, kamu sudah sampai di petualangan terakhir!
+            Ayo bermain dan buktikan bahwa kamu sudah memahami
+            hukum mim sukun.
+          </p>
+
+          <a
+            class="lesson-button"
+            href="https://share.gemini.google/Es0GN2TeDBVs"
+            target="_blank"
+            rel="noopener noreferrer">
+            Mainkan Game →
+          </a>
+        </div>
+
+      </section>
+
+
+      <!-- PENUTUP -->
+      <section class="learning-finish">
+        <div class="finish-icon">🏆</div>
+
+        <h2>Hebat! Kamu Sudah Menyelesaikan Petualangan Tajwid!</h2>
+
+        <p>
+          Teruslah berlatih membaca Al-Qur'an. Jangan lupa menerapkan
+          ilmu Tajwid yang sudah kamu pelajari dalam setiap bacaan.
+          Semangat belajar, adik-adik hebat!
+        </p>
+
+        <a href="index.html" class="button primary">
+          Kembali ke Beranda
+        </a>
+      </section>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <a href="index.html" class="brand">✦ TajwidKids</a>
+    <p>Belajar Tajwid Jadi Seru dan Menyenangkan!</p>
+    <p>Us Squad · Pendidikan Agama Islam · 2026</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

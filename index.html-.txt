@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TajwidKids | Belajar Tajwid Jadi Seru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar container">
+    <a class="brand" href="#beranda">✦ TajwidKids</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#beranda">Beranda</a></li><li><a href="#masalah">Masalah</a></li>
+      <li><a href="#solusi">Solusi</a></li><li><a href="#fitur">Fitur</a></li>
+      <li><a href="#akses">Akses</a></li><li><a href="#tim">Tim</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="hero section" id="beranda">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Belajar Tajwid Lebih Menyenangkan</span>
+      <h1>Belajar Ilmu Tajwid Jadi Seru dan Menyenangkan <span>Sambil Bermain!</span></h1>
+      <p>Aplikasi pembelajaran ilmu Tajwid berbasis Web dan Android untuk siswa Sekolah Dasar (SD) kelas 1–6. Dirancang dengan pendekatan belajar sambil bermain melalui kombinasi materi visual interaktif, video pelafalan, kuis, dan mini-game edukatif untuk membantu anak membaca Al-Qur'an dengan baik dan benar secara mandiri.</p>
+      <div class="button-row"><a class="button primary" href="belajar.html">Jelajahi Materi</a><a class="button outline" href="#akses">Akses Produk</a></div>
+      <p class="small-note">✓ Ramah anak · Interaktif · Belajar mandiri</p>
+    </div>
+    <div class="hero-visual reveal">
+      <img class="hero-image" src="https://i.ibb.co.com/CKzhgnkJ/tumbnail-tajwid-kids.jpg" alt="Tampilan utama aplikasi TajwidKids" data-fallback="Tampilan TajwidKids">
+      <span class="floating-label">📚 Yuk, belajar tajwid!</span>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="masalah">
+  <div class="container">
+    <div class="section-heading reveal"><span class="eyebrow">Mengapa TajwidKids?</span><h2>Tantangan Pembelajaran Tajwid di Sekolah Dasar</h2>
+      <p>Berdasarkan observasi pembelajaran di lingkungan Sekolah Dasar, mayoritas siswa masih mengalami kesulitan dalam membedakan dan menerapkan hukum bacaan Tajwid karena beberapa kendala berikut:</p></div>
+    <div class="grid three">
+      <article class="card reveal"><div class="card-icon blue">📖</div><h3>Metode Konvensional yang Monoton</h3><p>Pembelajaran Tajwid di kelas masih didominasi metode konvensional yang bersifat formalitas dan minim pemanfaatan teknologi interaktif.</p></article>
+      <article class="card reveal"><div class="card-icon orange">⏰</div><h3>Minim Media Latihan Mandiri</h3><p>Terbatasnya waktu tatap muka serta tidak tersedianya media latihan mandiri yang menarik bagi anak di luar jam pelajaran.</p></article>
+      <article class="card reveal"><div class="card-icon purple">🔊</div><h3>Kurangnya Umpan Balik Langsung</h3><p>Siswa tidak mendapatkan contoh pelafalan serta koreksi atau umpan balik instan saat berlatih membaca hukum Tajwid di rumah.</p></article>
+    </div>
+    <div class="target-box"><b>Target pengguna:</b><p><b>Utama:</b> Siswa SD kelas 1–6 (usia 6–12 tahun). <b>Sekunder:</b> Orang tua pendamping belajar di rumah serta Guru PAI dan Guru TPQ.</p></div>
+  </div>
+</section>
+
+<section class="section" id="solusi">
+  <div class="container solution-grid">
+    <div class="reveal"><img class="solution-image" src="https://i.ibb.co.com/ZzPpp2nP/Tampilan-dandy-neww.jpg" alt="Contoh tampilan antarmuka TajwidKids" data-fallback="Tampilan antarmuka TajwidKids"></div>
+    <div class="reveal"><span class="eyebrow">Solusi Pembelajaran</span><h2>TajwidKids: Solusi Belajar Tajwid Interaktif &amp; Gamifikatif</h2>
+      <p>TajwidKids hadir sebagai media pembelajaran digital berbasis Android yang menyederhanakan kaidah ilmu Tajwid ke dalam bentuk visual cerah, tombol besar ramah anak, dan bebas iklan. Konten disusun mengacu pada kurikulum PAI &amp; baca tulis Al-Qur'an SD/MI serta terverifikasi oleh guru Tajwid.</p>
+      <h3>Bagaimana cara kerjanya?</h3>
+      <p>Materi dibagi secara bertahap menjadi 5 modul petualangan dengan pola belajar yang konsisten di setiap modulnya: menyaksikan video penjelasan, membaca penjelasan bergambar, mengerjakan kuis interaktif, dan bermain game edukatif untuk meraih bintang serta lencana penghargaan.</p>
+      <ul class="benefits">
+        <li>✓ Memudahkan siswa memahami huruf hijaiyah, tanda baca, hingga hukum bacaan Tajwid melalui kombinasi video dan visual yang menarik.</li>
+        <li>✓ Meningkatkan motivasi belajar mandiri anak di rumah melalui sistem gamifikasi berupa poin, bintang, dan lencana progres belajar.</li>
+        <li>✓ Mendukung Guru PAI/TPQ dan orang tua dengan alternatif media belajar digital yang aman, terstruktur, dan mudah digunakan.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section soft" id="fitur">
+  <div class="container"><div class="section-heading reveal"><span class="eyebrow">Belajar Sambil Bermain</span><h2>Fitur Unggulan TajwidKids</h2><p>Dirancang khusus sesuai karakteristik kognitif anak usia Sekolah Dasar agar proses belajar terasa seperti bermain.</p></div>
+    <div class="grid three">
+      <article class="card reveal"><div class="card-icon blue">🎬</div><h3>Modul Materi &amp; Video Penjelasan</h3><p>Materi bertahap mulai dari Petualangan Huruf Hijaiyah, Club Tanda Baca &amp; Waqaf, Misteri Mad, Hukum Nun Sukun &amp; Tanwin, hingga Hukum Mim Sukun. Dilengkapi contoh video penjelasan.</p></article>
+      <article class="card reveal"><div class="card-icon orange">📝</div><h3>Kuis Latihan</h3><p>Latihan kuis menebak bacaan untuk membantu anak mengingat dan menguji pemahaman materi yang telah dipelajari.</p></article>
+      <article class="card reveal"><div class="card-icon green">🎮</div><h3>Game Edukatif</h3><p>Mini-game seru seperti mencocokkan huruf, menyusun kata, kartu memori, dan menyortir ayat sesuai hukum Tajwid.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="akses">
+  <div class="container access-panel reveal">
+    <div><span class="eyebrow">Mulai Petualanganmu</span><h2>Coba Aplikasi TajwidKids Sekarang</h2><p>Unduh file aplikasi Android (APK) untuk mencoba langsung seluruh modul dan permainan edukatif TajwidKids, atau lihat rancangan desain antarmuka interaktif kami.</p></div>
+    <div class="access-links">
+      <!-- Ganti tautan placeholder berikut dengan tautan APK dan Figma yang sebenarnya. -->
+      <a class="button light" href="#link-unduh-apk-tajwidkids">Unduh Aplikasi (APK Android)</a>
+      <a class="button glass" href="#link-prototipe-figma">Lihat Prototipe Desain (Figma)</a>
+      <a class="web-link" href="belajar.html">Buka Modul Pembelajaran Versi Web →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tim">
+  <div class="container"><div class="section-heading reveal"><span class="eyebrow">Di Balik TajwidKids</span><h2>Us Squad</h2><p>Mahasiswa Program Studi Pendidikan Agama Islam, Universitas Muhammadiyah Yogyakarta — Mata Kuliah Pengembangan Aplikasi Pembelajaran (Dosen Pengampu: Rinaldi, S.Kom., M.Eng.).</p></div>
+    <div class="team-grid">
+      <article class="team-card reveal"><img src="https://i.ibb.co.com/jPxR8MnQ/Whats-App-Image-2026-11-23-at-08-09-28.jpg" alt="Foto profil Muhammad Abil" data-fallback="Muhammad Abil"><h3>Muhammad Abil</h3><p>Design Aplikasi</p></article>
+      <article class="team-card reveal"><img src="https://i.ibb.co.com/9kPRTzgw/Whats-App-Image-2026-11-23-at-12-13-51.jpg" alt="Foto profil Dandy Abdoly" data-fallback="Dandy Abdoly"><h3>Dandy Abdoly</h3><p>Content Developer</p></article>
+      <article class="team-card reveal"><img src="https://i.ibb.co.com/ZqVSSpn/Whats-App-Image-2026-10-05-at-14-56-45.jpg" alt="Foto profil Hanna Nadia" data-fallback="Hanna Nadia"><h3>Hanna Nadia</h3><p>Content Developer</p></article>
+      <article class="team-card reveal"><img src="https://i.ibb.co.com/xKY9nK1j/Whats-App-Image-2026-11-23-at-08-35-35.jpg" alt="Foto profil Mumtazu Ni’amih Nurul Ihsani" data-fallback="Mumtazu Ni’amih"><h3>Mumtazu Ni’amih Nurul Ihsani</h3><p>Pengembang Aplikasi</p></article>
+      <article class="team-card reveal"><img src="https://i.ibb.co.com/99Chzk30/fiti-cipa.jpg" alt="Foto profil Putri Syifaun Nurani" data-fallback="Putri Syifaun"><h3>Putri Syifaun Nurani</h3><p>Content Developer</p></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer"><div class="container"><a class="brand" href="#beranda">✦ TajwidKids</a><p>Us Squad · Eksekutif/PAI · 2026</p><p>Tugas Akhir Mata Kuliah Pengembangan Aplikasi Pembelajaran</p></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
